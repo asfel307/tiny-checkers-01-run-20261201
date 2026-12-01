@@ -135,3 +135,4 @@ while True:
   g=P("/move",{"game":g["game"],"move":ch(g["position"],g["legal_moves"])})
  print(g['game'],g['outcome'],g['reason'],file=sys.stderr)
 print("done:",g.get('wins'),g.get('draws'),g.get('losses'),file=sys.stderr)
+# v5
